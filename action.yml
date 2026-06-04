@@ -1,0 +1,12 @@
+name: Setup Meilisearch
+inputs:
+  meilisearch-version:
+    description: The Meilisearch version to download (if necessary) and use
+  master-key:
+    description: Set the master key (enables API key authentication)
+  no-analytics:
+    description: Disable analytics (telemetry)
+    default: 'true'
+runs:
+  using: node24
+  main: index.js
